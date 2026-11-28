@@ -35,8 +35,8 @@ configs/inference*.json
 .DS_Store
 
 # Keep the published reference config and documentation examples.
-!configs/generated/site_feature_full_v3/
-!configs/generated/site_feature_full_v3/*.json
+!configs/OmniK/
+!configs/OmniK/*.json
 !demo/
 !demo/inputs/test.csv
 !demo/expected/predictions.tsv

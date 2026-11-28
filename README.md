@@ -101,7 +101,7 @@ The archive also supplies **20 per-modification TSV files** and **four human pro
 
 ```text
 OmniK/
-├── configs/generated/site_feature_full_v3/config.json  # Released architecture/settings
+├── configs/OmniK/config.json        # Released architecture/settings
 ├── src/models/                      # Sequence, structure, graph and task modules
 ├── src/utils/                       # Data loading, training, losses and calibration
 ├── tools/extract_esm_features_optimized.py             # ESM-2 / ESM-IF1 extraction

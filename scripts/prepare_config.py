@@ -26,7 +26,7 @@ def main():
         )
     root = Path(__file__).resolve().parents[1]
     config = json.loads(
-        (root / "configs/generated/site_feature_full_v3/config.json").read_text()
+        (root / "configs/OmniK/config.json").read_text()
     )
     feature = args.feature_root.resolve()
     output = args.output_root.resolve()
