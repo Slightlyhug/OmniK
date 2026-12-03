@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the versioned Zenodo resource record when using OmniK data or weights."
+message: "Please cite the OmniK preprint when using OmniK. If you use the data, weights, or prediction tables, please also cite the versioned Zenodo resource record."
 type: dataset
 title: "OmniK: Model weights and benchmark datasets for lysine post-translational modification prediction"
 version: "V1.0"
@@ -54,3 +54,41 @@ authors:
     given-names: "Ying"
     affiliation: "Department of Pharmacy of the Second Affiliated Hospital of Zhejiang University School of Medicine, and Zhejiang University-University of Edinburgh Institute (ZJE), Zhejiang University"
     orcid: "https://orcid.org/0000-0002-3020-7892"
+preferred-citation:
+  type: article
+  title: "OmniK: Prediction of Lysine Post-Translational Modification States and Analysis of Cross-Talk Candidates Based on Multimodal Deep Learning"
+  journal: bioRxiv
+  year: 2026
+  date-published: 2026-12-02
+  notes: Preprint
+  doi: 10.64898/2026.12.02.770747
+  url: https://doi.org/10.64898/2026.12.02.770747
+  authors:
+    - family-names: "Chi"
+      given-names: "Ying"
+    - family-names: "Peng"
+      given-names: "Jiahua"
+    - family-names: "Fang"
+      given-names: "Yingbo"
+    - family-names: "Li"
+      given-names: "Muxuan"
+    - family-names: "Xiao"
+      given-names: "Yueming"
+    - family-names: "Qian"
+      given-names: "Qiuting"
+    - family-names: "Wang"
+      given-names: "Zirui"
+    - family-names: "Qu"
+      given-names: "Yuan"
+    - family-names: "Liu"
+      given-names: "Jinliang"
+    - family-names: "Rao"
+      given-names: "Fu"
+    - family-names: "Zhao"
+      given-names: "Jingjing"
+    - family-names: "Zhao"
+      given-names: "Make"
+    - family-names: "Chen"
+      given-names: "Qiuxu"
+    - family-names: "Ke"
+      given-names: "Yuehai"

@@ -2,7 +2,8 @@
 
 **Multimodal, multi-task prediction of lysine post-translational modification states.**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24533479.svg)](https://doi.org/10.5281/zenodo.24533479)
+[![bioRxiv preprint](https://img.shields.io/badge/bioRxiv-preprint-B31B1B.svg)](https://doi.org/10.64898/2026.12.02.770747)
+[![Zenodo resource DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24533479.svg)](https://doi.org/10.5281/zenodo.24533479)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Data and weights: CC BY 4.0](https://img.shields.io/badge/Data%20%26%20weights-CC%20BY%204.0-green.svg)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -13,6 +14,8 @@ The release has three components:
 1. **Source code** for feature extraction, training, probability export, and evaluation in this repository.
 2. **Benchmark data and pretrained weights** on [Zenodo, version V1.0](https://zenodo.org/records/24533479), including the fixed training, validation, and test CSVs.
 3. **LysPTM-StateDB and downstream resources** in the same archive: curated PTM tables, perturbation data, interaction data, and human proteome prediction subsets.
+
+**Paper:** [Read the bioRxiv preprint](https://doi.org/10.64898/2026.12.02.770747) · [Cite OmniK](#citation)
 
 **Data and model DOI: [10.5281/zenodo.24533479](https://doi.org/10.5281/zenodo.24533479).** Use this version-specific DOI to identify the resources used in an experiment.
 
@@ -339,7 +342,30 @@ Source code: **MIT**, see [LICENSE](LICENSE). Datasets, pretrained OmniK weights
 
 ## Citation
 
-Please cite the versioned resource record when using the data, weights, or prediction tables. This DOI identifies the **resource archive**; it is not a manuscript DOI. GitHub's “Cite this repository” entry is supplied through [CITATION.cff](CITATION.cff).
+### OmniK paper
+
+If you use OmniK in your research, please cite the [bioRxiv preprint](https://doi.org/10.64898/2026.12.02.770747). GitHub's “Cite this repository” entry uses the paper citation in [CITATION.cff](CITATION.cff).
+
+> Chi, Y. et al. (2026). OmniK: Prediction of Lysine Post-Translational Modification States and Analysis of Cross-Talk Candidates Based on Multimodal Deep Learning. *bioRxiv* (preprint). [10.64898/2026.12.02.770747](https://doi.org/10.64898/2026.12.02.770747).
+
+```bibtex
+@article{chi2026omnik,
+  author = {Chi, Ying and Peng, Jiahua and Fang, Yingbo and Li, Muxuan and
+            Xiao, Yueming and Qian, Qiuting and Wang, Zirui and Qu, Yuan and
+            Liu, Jinliang and Rao, Fu and Zhao, Jingjing and Zhao, Make and
+            Chen, Qiuxu and Ke, Yuehai},
+  title = {{OmniK}: Prediction of Lysine Post-Translational Modification States and
+           Analysis of Cross-Talk Candidates Based on Multimodal Deep Learning},
+  journal = {bioRxiv},
+  year = {2026},
+  doi = {10.64898/2026.12.02.770747},
+  url = {https://doi.org/10.64898/2026.12.02.770747}
+}
+```
+
+### Data and model resources
+
+If you use the benchmark data, pretrained weights, or prediction tables, please also cite the versioned Zenodo resource record:
 
 ```bibtex
 @dataset{peng2026omnik,
